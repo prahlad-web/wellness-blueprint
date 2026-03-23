@@ -7,7 +7,7 @@ export default function AboutUs() {
         <div className="container mx-auto px-4 md:px-8 text-center">
           <h1 className="text-4xl font-bold md:text-6xl">About Wellness Blueprint</h1>
           <p className="mt-6 mx-auto max-w-2xl text-xl text-zinc-600">
-            We are dedicated to helping American families navigate their most important financial and home-related decisions with confidence and clarity.
+            Our Mission: Compliant, High-Intent Lead Generation
           </p>
         </div>
       </section>
@@ -18,10 +18,10 @@ export default function AboutUs() {
             <div className="space-y-6">
               <h2 className="text-3xl font-bold">Our Mission</h2>
               <p className="text-lg leading-relaxed text-zinc-600">
-                At Wellness Blueprint, we believe that every American deserves access to transparent, professional guidance. Whether you're drowning in high-interest debt or looking to improve your home's energy efficiency, our goal is to connect you with the right experts who can deliver real results.
+                We operate strictly as a data-driven media agency specialized in the Home Services and Warranty vertical, focusing on premium US traffic. Our Next.js infrastructure is engineered for speed and conversion, maintaining absolute TCPA and CAN-SPAM compliance to deliver maximum ROI for our tier-1 partners.
               </p>
               <p className="text-lg leading-relaxed text-zinc-600">
-                We've built a network of pre-vetted partners across the United States, ensuring that no matter where you are, you can find local help that you can trust.
+                From compliant acquisition flows to rigorous partner QA, our team emphasizes brand safety, transparent attribution, and measurable outcomes—so managers can scale with confidence.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-4">

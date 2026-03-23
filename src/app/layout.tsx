@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import VisualEditsMessenger from "../visual-edits/VisualEditsMessenger";
 import ErrorReporter from "@/components/ErrorReporter";
@@ -6,8 +7,15 @@ import Script from "next/script";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MobileStickyCTA } from "@/components/MobileStickyCTA";
+import ExitIntentModal from "@/components/ExitIntentModal";
 
 const BASE_URL = "https://wellnessblueprint.com";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -116,7 +124,7 @@ export default function RootLayout({
 }>) {
   return (
       <html lang="en">
-        <body className="antialiased overflow-x-hidden bg-gradient-to-br from-white via-slate-50 to-slate-100">
+        <body className={`${inter.variable} antialiased overflow-x-hidden bg-white`}>
           <Script
             id="organization-schema"
             type="application/ld+json"
@@ -152,6 +160,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <MobileStickyCTA />
+        <ExitIntentModal />
         <VisualEditsMessenger />
       </body>
     </html>

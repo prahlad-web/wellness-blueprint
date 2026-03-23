@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { LeadForm } from "@/components/LeadForm";
 import { Button } from "@/components/ui/button";
+import { TrustBar } from "@/components/TrustBar";
 
 export const metadata: Metadata = {
   title: "Compare Debt Relief & Home Services | Wellness Blueprint",
@@ -301,10 +302,12 @@ export default function HomePage() {
           </div>
         </section>
 
+        <TrustBar />
+
         {/* Stats */}
         <section className="relative border-y bg-white py-10 md:py-16">
           <div className="container mx-auto px-4 md:px-8">
-            <div className="grid grid-cols-2 gap-6 md:grid-cols-4 md:gap-8">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-4 md:gap-8">
               {stats.map((stat) => (
                 <div key={stat.label} className="group relative text-center">
                   <div className="mb-2 flex justify-center md:mb-3">

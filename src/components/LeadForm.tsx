@@ -442,11 +442,11 @@ export function LeadForm() {
                     maxLength={5}
                     value={formData.zipCode}
                     onChange={(e) => setFormData({ ...formData, zipCode: e.target.value.replace(/\D/g, "") })}
-                    className="h-14 text-center text-2xl font-bold tracking-[0.3em] transition-all focus:ring-2 focus:ring-primary/20 md:h-16"
+                    className="h-14 rounded-xl border border-zinc-200 text-center text-2xl font-bold tracking-[0.3em] placeholder:text-zinc-400 transition-all focus-visible:ring-primary/40 md:h-16"
                   />
                   <Button 
                     type="button" 
-                    className="h-12 w-full text-lg shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:shadow-primary/30 md:h-14" 
+                    className="h-12 w-full rounded-xl text-lg shadow-[0_4px_24px_rgba(0,0,0,0.05)] transition-transform hover:scale-[1.01] md:h-14" 
                     disabled={!isStep3Valid} 
                     onClick={nextStep}
                   >
@@ -483,7 +483,7 @@ export function LeadForm() {
                         placeholder="John"
                         value={formData.firstName}
                         onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
-                        className="h-12 transition-all focus:ring-2 focus:ring-primary/20"
+                        className="h-12 rounded-xl border border-zinc-200 placeholder:text-zinc-400 transition-all focus-visible:ring-primary/40"
                         required
                       />
                     </div>
@@ -493,7 +493,7 @@ export function LeadForm() {
                         placeholder="Doe"
                         value={formData.lastName}
                         onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
-                        className="h-12 transition-all focus:ring-2 focus:ring-primary/20"
+                        className="h-12 rounded-xl border border-zinc-200 placeholder:text-zinc-400 transition-all focus-visible:ring-primary/40"
                         required
                       />
                     </div>
@@ -505,7 +505,7 @@ export function LeadForm() {
                       placeholder="john@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="h-12 transition-all focus:ring-2 focus:ring-primary/20"
+                      className="h-12 rounded-xl border border-zinc-200 placeholder:text-zinc-400 transition-all focus-visible:ring-primary/40"
                       required
                     />
                   </div>
@@ -516,7 +516,7 @@ export function LeadForm() {
                       placeholder="(555) 000-0000"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="h-12 transition-all focus:ring-2 focus:ring-primary/20"
+                      className="h-12 rounded-xl border border-zinc-200 placeholder:text-zinc-400 transition-all focus-visible:ring-primary/40"
                       required
                     />
                   </div>
@@ -536,7 +536,7 @@ export function LeadForm() {
 
                   <Button 
                     type="submit" 
-                    className="h-12 w-full text-lg shadow-lg shadow-primary/20 transition-all hover:shadow-xl hover:shadow-primary/30 md:h-14" 
+                    className="h-12 w-full rounded-xl text-lg shadow-[0_4px_24px_rgba(0,0,0,0.05)] transition-transform hover:scale-[1.01] md:h-14" 
                     disabled={isSubmitting || !isStep4Valid}
                   >
                     {isSubmitting ? (
